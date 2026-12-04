@@ -19,6 +19,7 @@ Codice Chiaro [Codice Chiaro](https://dantesk.github.io/codice-chiaro/en)
 
 #### Currently
 Surveyor Engineer at [Fugro](https://fugro.com)
+
 Fullstack at [Yuwipi](https://www.yuwipi.de/)
 
 Freelancer
