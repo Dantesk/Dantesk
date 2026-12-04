@@ -11,7 +11,7 @@
 <hr>
 
 
-## :briefcase: Personal Project
+## :boom: Personal Project
 Codice Chiaro [Codice Chiaro](https://dantesk.github.io/codice-chiaro/en)
 
 
