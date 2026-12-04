@@ -10,9 +10,15 @@
 [![](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)](https://react.dev/)
 <hr>
 
+
+## :briefcase: Personal Project
+Codice Chiaro [Codice Chiaro](https://dantesk.github.io/codice-chiaro/en)
+
+
 ## :briefcase: Experience 
 
 #### Currently
+Surveyor Engineer at [Fugro](https://fugro.com)
 Developer at [Yuwipi](https://www.yuwipi.de/)
 
 Freelancer
